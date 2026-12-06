@@ -1,0 +1,7 @@
+# Practice hashes for the Academy Toolbox playground.
+# Three fictional users, three MD5 hashes. Every password IS in
+# ../wordlists/common-200.txt — crack them with john (see README.md).
+# These are teaching hashes of terrible passwords, not real accounts.
+alice:5f4dcc3b5aa765d61d8327deb882cf99
+bob:0d107d09f5bbe40cade3de5c71e9e9b7
+carol:0571749e2ac330a7455809c6b0e7af90

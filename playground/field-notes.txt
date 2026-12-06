@@ -1,0 +1,15 @@
+FIELD NOTES — Harbor Street Dental, front-desk PC refresh
+Technician: J. Alvarez (fictional practice file for Hackbydoing students)
+Date: 2026-11-18
+
+- Replaced the reception PC. Old drive wiped per office policy.
+- Router admin password moved into the office password manager.
+- Front-desk staff asked for the scam-pop-up lesson again —
+  two fake "virus alert" pages this month, both closed correctly.
+- Follow-up: enable automatic updates on the imaging PC in Room 2.
+
+Everything in this file is made up for training. The exercise:
+before you read a file, ask the file about itself. Run
+  exiftool field-notes.txt
+and see how much it tells you — name, size, type, timestamps —
+without showing you a single word of the contents.
