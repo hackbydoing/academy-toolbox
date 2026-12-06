@@ -1,0 +1,1 @@
+{"build":{"dockerfile":"Dockerfile"},"customizations":{"vscode":{"extensions":[]}},"name":"Academy Toolbox — Hackbydoing","postCreateCommand":"bash toolbox-check.sh && echo '🧰 Welcome to the Academy Toolbox — every tool is installed and ready. Run bash toolbox-check.sh any time to re-check.'","remoteUser":"vscode"}
